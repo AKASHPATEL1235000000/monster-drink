@@ -1,0 +1,27 @@
+@import "tailwindcss";
+@font-face {
+  font-family: 'Dirty Brush';
+  src: url('/assets/fonts/DirtyBrush.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  font-family: 'Dirty Brush', sans-serif;
+}
+
+.font-kaushan {
+  font-family: "Kaushan Script", cursive;
+}
+
+
+/* Scrollbar hide karne ke liye */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE aur Edge ke liye */
+  scrollbar-width: none;     /* Firefox ke liye */
+}
+
